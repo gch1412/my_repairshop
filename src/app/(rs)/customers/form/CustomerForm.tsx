@@ -69,7 +69,7 @@ function CustomerForm({ customer, isManager = false }: PropsType) {
 
     useEffect(()=> {
         form.reset(hasCustomerId ? defaultValues : emptyValues)
-    }, [form, customerId, hasCustomerId, defaultValues, emptyValues])
+    }, [customerId])
 
     const {
         execute: executeSave,
